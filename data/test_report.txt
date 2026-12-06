@@ -1,0 +1,119 @@
+資料集測試｜執行時間 2026-12-06 15:36｜時刻表測試日期 2026-12-12
+
+============================================================
+[文化部] 音樂表演資訊（category=1）
+============================================================
+  原始資料已存：data\raw\culture_cat1.json
+  活動總數：452
+  未來 14 天場次：126
+    缺經緯度：6（5%）
+    缺結束時間：0（0%）
+    結束時間疑似預設值（23:00/23:59）：3（2%）
+    缺票價：117（93%）
+  範例 3 筆：
+    - 安德烈亞・范佐 Intimacy Vol.2 鋼琴演奏會台灣站
+      2026/12/06 19:30:00 ~ 2026/12/06 23:59:00｜國立高雄師範大學活動中心演藝廳
+      座標 (None, None)｜票價：3000、2700、2200、1700、1200
+    - 再創巔峰
+      2026/12/06 19:30:00 ~ 2026/12/06 21:10:00｜國家兩廳院演奏廳
+      座標 (25.0367564, 121.519047)｜票價：（未提供）
+    - 《少年英雄會》—2026台北愛樂少年樂團20週年慶典音樂會
+      2026/12/06 19:30:00 ~ 2026/12/06 21:30:00｜國家音樂廳
+      座標 (25.0367564, 121.519047)｜票價：（未提供）
+
+============================================================
+[文化部] 演唱會（category=17）
+============================================================
+  原始資料已存：data\raw\culture_cat17.json
+  活動總數：10
+  未來 14 天場次：3
+    缺經緯度：2（67%）
+    缺結束時間：0（0%）
+    結束時間疑似預設值（23:00/23:59）：2（67%）
+    缺票價：1（33%）
+  範例 3 筆：
+    - AKINO GENESIS 台北個人演唱會 “新時代開啟.”
+      2026/12/12 18:00:00 ~ 2026/12/12 23:59:00｜CLAPPER STUDIO 展演廳(三創生活)
+      座標 (None, None)｜票價：3200、2600
+    - 寶吉祥歌之饗宴17-贊聲 陳怡婷演唱會
+      2026/12/19 19:00:00 ~ 2026/12/19 23:59:00｜台北國際會議中心大會堂
+      座標 (25.0336111, 121.5608333)｜票價：4200、3800、3400、3000、2600、2200、1800
+    - 《我們在一起了，說自家的故事⋯⋯》音樂會
+      2026/12/20 15:30:00 ~ 2026/12/20 17:00:00｜《我們在一起了，說自家的故事⋯⋯》音樂會
+      座標 (None, None)｜票價：（未提供）
+
+============================================================
+[TDX] 取得 Access Token
+============================================================
+  ✅ 取得 Token 成功
+
+============================================================
+[TDX] 高鐵車站
+============================================================
+  原始資料已存：data\raw\thsr_station.json
+  車站數：12
+  欄位：['StationUID', 'StationID', 'StationCode', 'StationName', 'StationAddress', 'OperatorID', 'StationPosition', 'LocationCity', 'LocationCityCode', 'LocationTown', 'LocationTownCode', 'UpdateTime', 'VersionID']
+  第 1 筆：
+    {"StationUID": "THSR-0990", "StationID": "0990", "StationCode": "NAK", "StationName": {"Zh_tw": "南港", "En": "Nangang", "Ja": "南港", "Ko": "난강"}, "StationAddress": "台北市南港區南港路一段313號", "OperatorID": "THSR", "StationPosition": {"PositionLon": 121.60709, "PositionLat": 25.053704, "GeoHash": "wsqqx0zs6"}, "LocationCity": "臺北市", "LocationCityCode": "TPE", "LocationTown": "南港區", "LocationTownCode": "630000
+
+============================================================
+[TDX] 高鐵每日時刻表：臺北 → 新竹（2026-12-12）
+============================================================
+  原始資料已存：data\raw\thsr_od_taipei_hsinchu.json
+  當日班次：53
+  欄位：['TrainDate', 'DailyTrainInfo', 'OriginStopTime', 'DestinationStopTime', 'UpdateTime', 'VersionID']
+  第 1 筆：
+    {"TrainDate": "2026-12-12", "DailyTrainInfo": {"TrainNo": "0803", "Direction": 0, "StartingStationID": "0990", "StartingStationName": {"Zh_tw": "南港", "En": "Nangang", "Ja": null, "Ko": null}, "EndingStationID": "1070", "EndingStationName": {"Zh_tw": "左營", "En": "Zuoying", "Ja": null, "Ko": null}, "Note": {}, "Overnight": false}, "OriginStopTime": {"StopSequence": 2, "StationID": "1000", "StationNa
+  最後 3 班發車時間：['22:26', '22:41', '23:00']
+
+============================================================
+[TDX] 臺鐵車站
+============================================================
+  原始資料已存：data\raw\tra_station.json
+  車站數：245
+  欄位：['StationUID', 'StationID', 'StationName', 'StationPosition', 'StationAddress', 'StationPhone', 'StationClass', 'StationURL']
+  第 1 筆：
+    {"StationUID": "TRA-0900", "StationID": "0900", "StationName": {"Zh_tw": "基隆", "En": "Keelung", "Ja": "基隆", "Kr": "지롱"}, "StationPosition": {"PositionLon": 121.73837, "PositionLat": 25.13191}, "StationAddress": "203001基隆市中山區中山一路 16 之 1 號", "StationPhone": "02-24263743", "StationClass": "1", "StationURL": "https://www.trc.com.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/0900"}
+
+============================================================
+[TDX] 臺鐵每日時刻表：臺北 → 新竹（2026-12-12）
+============================================================
+  原始資料已存：data\raw\tra_od_taipei_hsinchu.json
+  當日班次：83
+  第 1 筆欄位：['TrainInfo', 'StopTimes']
+  最後 3 班發車時間：['21:55', '22:15', '22:40']
+  第 1 筆：
+    {"TrainInfo": {"TrainNo": "1", "Direction": 1, "TrainTypeID": "1106", "TrainTypeCode": "3", "TrainTypeName": {"Zh_tw": "自強(商務專開列車)", "En": "Tze-Chiang Express", "Ja": "自強", "Kr": "즈창"}, "TripHeadSign": "往臺北-環島", "StartingStationID": "1000", "StartingStationName": {"Zh_tw": "臺北", "En": "Taipei", "Ja": "台北", "Kr": "타이베이"}, "EndingStationID": "1001", "EndingStationName": {"Zh_tw": "臺北-環島", "En": "Tai
+
+============================================================
+[TDX] 臺北捷運車站
+============================================================
+  原始資料已存：data\raw\trtc_station.json
+  車站數：122
+  欄位：['StationUID', 'StationID', 'StationName', 'StationAddress', 'BikeAllowOnHoliday', 'SrcUpdateTime', 'StationPosition', 'LocationCity', 'LocationCityCode', 'LocationTown', 'LocationTownCode', 'UpdateTime', 'VersionID']
+  第 1 筆：
+    {"StationUID": "TRTC-BL01", "StationID": "BL01", "StationName": {"Zh_tw": "頂埔", "En": "Dingpu", "Ja": "頂埔", "Ko": "딩푸"}, "StationAddress": "236040新北市土城區中央路4段51之6號B3", "BikeAllowOnHoliday": true, "SrcUpdateTime": "2026-09-30T00:00:00+08:00", "StationPosition": {"PositionLon": 121.418744, "PositionLat": 24.959351, "GeoHash": "wsqmfzwqv"}, "LocationCity": "新北市", "LocationCityCode": "NWT", "LocationTo
+
+============================================================
+[TDX] 臺北捷運首末班車
+============================================================
+  原始資料已存：data\raw\trtc_first_last.json
+  筆數：245
+  欄位：['LineNo', 'LineID', 'StationID', 'StationName', 'TripHeadSign', 'DestinationStaionID', 'DestinationStationName', 'TrainType', 'FirstTrainTime', 'LastTrainTime', 'ServiceDay', 'SrcUpdateTime', 'UpdateTime', 'VersionID']
+  第 1 筆：
+    {"LineNo": "BL", "LineID": "BL", "StationID": "BL01", "StationName": {"Zh_tw": "頂埔", "En": "Dingpu", "Ja": "頂埔", "Ko": "딩푸"}, "TripHeadSign": "往南港展覽館", "DestinationStaionID": "BL23", "DestinationStationName": {"Zh_tw": "南港展覽館", "En": "Taipei Nangang Exhibition Center", "Ja": "南港展覧館", "Ko": "난강 전람관"}, "TrainType": 0, "FirstTrainTime": "06:00", "LastTrainTime": "00:00", "ServiceDay": {"Monday": true
+
+============================================================
+測試結果總覽
+============================================================
+  ✅ 文化部 音樂表演資訊           未來14天 126 場
+  ✅ 文化部 演唱會              未來14天 3 場
+  ✅ TDX Token            
+  ✅ TDX 高鐵車站             12 站
+  ✅ TDX 高鐵時刻表            53 班
+  ✅ TDX 臺鐵車站             245 站
+  ✅ TDX 臺鐵時刻表            83 班
+  ✅ TDX 臺北捷運車站           122 站
+  ✅ TDX 臺北捷運首末班車         245 筆
+
+  本次 TDX 資料呼叫：6 次（另加 1 次取 Token）

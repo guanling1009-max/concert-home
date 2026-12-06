@@ -1,0 +1,4 @@
+# 複製這個檔案並改名為 .env，再填入 TDX 會員中心的 API 金鑰
+# .env 不要上傳到 GitHub，也不要貼到聊天裡
+TDX_CLIENT_ID=填入你的Client_Id
+TDX_CLIENT_SECRET=填入你的Client_Secret
